@@ -1,0 +1,14 @@
+# Manter o repositório público restrito à entrega revisada.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/previa/
+/previa/*
+!/previa/gerar.py
+*.zip
+*.psd
+*.ai
+*.pdf
+.DS_Store
+Thumbs.db
